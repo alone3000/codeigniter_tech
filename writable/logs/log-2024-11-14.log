@@ -1,0 +1,705 @@
+CRITICAL - 2024-11-14 05:10:27 --> TypeError: sizeof(): Argument #1 ($value) must be of type Countable|array, stdClass given
+[Method: GET, Route: edit/30]
+in APPPATH\Views\todo.php on line 65.
+ 1 SYSTEMPATH\View\View.php(234): include()
+ 2 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('todo', [], true)
+ 4 APPPATH\Controllers\Todo.php(40): view('todo', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->edit('30')
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 05:11:29 --> TypeError: sizeof(): Argument #1 ($value) must be of type Countable|array, null given
+[Method: GET, Route: edit/30]
+in APPPATH\Views\todo.php on line 65.
+ 1 SYSTEMPATH\View\View.php(234): include()
+ 2 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('todo', [], true)
+ 4 APPPATH\Controllers\Todo.php(40): view('todo', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->edit('30')
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 05:11:29 --> [Caused by] ErrorException: Undefined variable $todos
+in APPPATH\Views\todo.php on line 65.
+ 1 APPPATH\Views\todo.php(65): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $todos', 'D:\\Documents\\xamppserver\\htdocs\\advancephp\\PHP_FRAMEWORK\\code9\\app\\Views\\todo.php', 65)
+ 2 SYSTEMPATH\View\View.php(234): include('D:\\Documents\\xamppserver\\htdocs\\advancephp\\PHP_FRAMEWORK\\code9\\app\\Views\\todo.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('todo', [], true)
+ 5 APPPATH\Controllers\Todo.php(40): view('todo', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->edit('30')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 05:17:15 --> Error: Call to undefined function App\Controllers\index()
+[Method: GET, Route: edit/30]
+in APPPATH\Controllers\Todo.php on line 40.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->edit('30')
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 05:17:16 --> ArgumentCountError: Too few arguments to function App\Controllers\Todo::index(), 0 passed in D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\CodeIgniter.php on line 933 and exactly 1 expected
+[Method: GET, Route: todo]
+in APPPATH\Controllers\Todo.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->index()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 05:18:27 --> Error: Call to undefined function App\Controllers\index()
+[Method: GET, Route: edit/30]
+in APPPATH\Controllers\Todo.php on line 40.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->edit('30')
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+INFO - 2024-11-14 05:24:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 05:24:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 05:29:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 05:29:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 05:29:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 05:30:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 05:38:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2024-11-14 05:38:47 --> ErrorException: Undefined variable $ed
+[Method: GET, Route: todo]
+in APPPATH\Views\todo.php on line 65.
+ 1 APPPATH\Views\todo.php(65): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $ed', 'D:\\Documents\\xamppserver\\htdocs\\advancephp\\PHP_FRAMEWORK\\code9\\app\\Views\\todo.php', 65)
+ 2 SYSTEMPATH\View\View.php(234): include('D:\\Documents\\xamppserver\\htdocs\\advancephp\\PHP_FRAMEWORK\\code9\\app\\Views\\todo.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('todo', [], true)
+ 5 APPPATH\Controllers\Todo.php(16): view('todo', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 05:38:57 --> ErrorException: Undefined variable $ed
+[Method: GET, Route: todo]
+in APPPATH\Views\todo.php on line 65.
+ 1 APPPATH\Views\todo.php(65): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $ed', 'D:\\Documents\\xamppserver\\htdocs\\advancephp\\PHP_FRAMEWORK\\code9\\app\\Views\\todo.php', 65)
+ 2 SYSTEMPATH\View\View.php(234): include('D:\\Documents\\xamppserver\\htdocs\\advancephp\\PHP_FRAMEWORK\\code9\\app\\Views\\todo.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('todo', [], true)
+ 5 APPPATH\Controllers\Todo.php(16): view('todo', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 05:39:24 --> ErrorException: Undefined variable $ed
+[Method: GET, Route: todo]
+in APPPATH\Views\todo.php on line 65.
+ 1 APPPATH\Views\todo.php(65): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $ed', 'D:\\Documents\\xamppserver\\htdocs\\advancephp\\PHP_FRAMEWORK\\code9\\app\\Views\\todo.php', 65)
+ 2 SYSTEMPATH\View\View.php(234): include('D:\\Documents\\xamppserver\\htdocs\\advancephp\\PHP_FRAMEWORK\\code9\\app\\Views\\todo.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('todo', [], true)
+ 5 APPPATH\Controllers\Todo.php(16): view('todo', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+INFO - 2024-11-14 05:39:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 05:48:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 05:48:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 05:48:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2024-11-14 05:48:57 --> Error: Cannot use object of type stdClass as array
+[Method: GET, Route: todo]
+in APPPATH\Views\todo.php on line 64.
+ 1 SYSTEMPATH\View\View.php(234): include()
+ 2 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('todo', [], true)
+ 4 APPPATH\Controllers\Todo.php(16): view('todo', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->index()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+INFO - 2024-11-14 05:49:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 05:49:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 05:49:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 05:49:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 05:49:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 05:50:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 05:50:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 05:50:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 05:50:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 05:53:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 05:53:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 05:53:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 05:53:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 05:53:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 05:53:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 05:53:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 05:53:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 05:53:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 05:53:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 05:53:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 05:53:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 05:53:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 05:53:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 06:04:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2024-11-14 06:04:59 --> ErrorException: Undefined array key 2
+[Method: GET, Route: todo]
+in APPPATH\Views\todo.php on line 92.
+ 1 APPPATH\Views\todo.php(92): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key 2', 'D:\\Documents\\xamppserver\\htdocs\\advancephp\\PHP_FRAMEWORK\\code9\\app\\Views\\todo.php', 92)
+ 2 SYSTEMPATH\View\View.php(234): include('D:\\Documents\\xamppserver\\htdocs\\advancephp\\PHP_FRAMEWORK\\code9\\app\\Views\\todo.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('todo', [], true)
+ 5 APPPATH\Controllers\Todo.php(16): view('todo', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+INFO - 2024-11-14 06:07:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 06:14:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 06:14:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 06:14:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 06:15:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 06:16:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 06:17:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 06:17:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 06:17:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 06:17:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 06:19:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 06:19:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 06:19:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 06:19:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 06:20:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 06:22:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 06:22:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 06:22:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 06:22:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 06:22:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 06:22:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 06:22:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 06:23:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 06:23:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 06:23:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 06:23:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 06:26:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 06:26:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-14 06:27:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2024-11-14 07:18:30 --> mysqli_sql_exception: Unknown column 'title' in 'field list' in D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `todos` ...', 0)
+#1 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `todos` ...')
+#2 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `todos` ...')
+#3 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Database\BaseBuilder.php(2516): CodeIgniter\Database\BaseConnection->query('UPDATE `todos` ...', Array, false)
+#4 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\app\Models\Todos.php(26): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\app\Controllers\Todo.php(52): App\Models\Todos->update('41', Array)
+#6 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\CodeIgniter.php(933): App\Controllers\Todo->update()
+#7 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+#8 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2024-11-14 07:18:30 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'title' in 'field list'
+[Method: POST, Route: edit]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2516): CodeIgniter\Database\BaseConnection->query('UPDATE `todos` SET `title` = :title:, `status` = :status:
+WHERE `id` = :id:', [...], false)
+ 2 APPPATH\Models\Todos.php(26): CodeIgniter\Database\BaseBuilder->update([...])
+ 3 APPPATH\Controllers\Todo.php(52): App\Models\Todos->update('41', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->update()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 07:18:30 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'title' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `todos` SET `title` = \'kljsdfkwelcome\', `status` = \'on\'
+WHERE `id` = \'41\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `todos` SET `title` = \'kljsdfkwelcome\', `status` = \'on\'
+WHERE `id` = \'41\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2516): CodeIgniter\Database\BaseConnection->query('UPDATE `todos` SET `title` = :title:, `status` = :status:
+WHERE `id` = :id:', [...], false)
+ 4 APPPATH\Models\Todos.php(26): CodeIgniter\Database\BaseBuilder->update([...])
+ 5 APPPATH\Controllers\Todo.php(52): App\Models\Todos->update('41', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->update()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 07:18:30 --> [Caused by] mysqli_sql_exception: Unknown column 'title' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `todos` SET `title` = \'kljsdfkwelcome\', `status` = \'on\'
+WHERE `id` = \'41\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `todos` SET `title` = \'kljsdfkwelcome\', `status` = \'on\'
+WHERE `id` = \'41\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `todos` SET `title` = \'kljsdfkwelcome\', `status` = \'on\'
+WHERE `id` = \'41\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2516): CodeIgniter\Database\BaseConnection->query('UPDATE `todos` SET `title` = :title:, `status` = :status:
+WHERE `id` = :id:', [...], false)
+ 5 APPPATH\Models\Todos.php(26): CodeIgniter\Database\BaseBuilder->update([...])
+ 6 APPPATH\Controllers\Todo.php(52): App\Models\Todos->update('41', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->update()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 07:21:22 --> ErrorException: Undefined variable $todos
+[Method: POST, Route: todo1]
+in APPPATH\Views\todo1.php on line 1.
+ 1 APPPATH\Views\todo1.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $todos', 'D:\\Documents\\xamppserver\\htdocs\\advancephp\\PHP_FRAMEWORK\\code9\\app\\Views\\todo1.php', 1)
+ 2 SYSTEMPATH\View\View.php(234): include('D:\\Documents\\xamppserver\\htdocs\\advancephp\\PHP_FRAMEWORK\\code9\\app\\Views\\todo1.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('todo1', [], true)
+ 5 APPPATH\Controllers\Todo.php(65): view('todo1')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->todo1()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 07:24:30 --> ErrorException: Undefined variable $todos
+[Method: POST, Route: todo1]
+in APPPATH\Views\todo1.php on line 1.
+ 1 APPPATH\Views\todo1.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $todos', 'D:\\Documents\\xamppserver\\htdocs\\advancephp\\PHP_FRAMEWORK\\code9\\app\\Views\\todo1.php', 1)
+ 2 SYSTEMPATH\View\View.php(234): include('D:\\Documents\\xamppserver\\htdocs\\advancephp\\PHP_FRAMEWORK\\code9\\app\\Views\\todo1.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('todo1', [], true)
+ 5 APPPATH\Controllers\Todo.php(65): view('todo1')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->todo1()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-11-14 07:24:32 --> mysqli_sql_exception: Unknown column 'title' in 'field list' in D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `todos` ...', 0)
+#1 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `todos` ...')
+#2 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `todos` ...')
+#3 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Database\BaseBuilder.php(2516): CodeIgniter\Database\BaseConnection->query('UPDATE `todos` ...', Array, false)
+#4 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\app\Models\Todos.php(26): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\app\Controllers\Todo.php(52): App\Models\Todos->update(NULL, Array)
+#6 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\CodeIgniter.php(933): App\Controllers\Todo->update()
+#7 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+#8 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2024-11-14 07:24:32 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'title' in 'field list'
+[Method: POST, Route: edit]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2516): CodeIgniter\Database\BaseConnection->query('UPDATE `todos` SET `title` = :title:, `status` = :status:
+WHERE `id` IS NULL', [...], false)
+ 2 APPPATH\Models\Todos.php(26): CodeIgniter\Database\BaseBuilder->update([...])
+ 3 APPPATH\Controllers\Todo.php(52): App\Models\Todos->update(null, [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->update()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 07:24:32 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'title' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `todos` SET `title` = NULL, `status` = NULL
+WHERE `id` IS NULL')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `todos` SET `title` = NULL, `status` = NULL
+WHERE `id` IS NULL')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2516): CodeIgniter\Database\BaseConnection->query('UPDATE `todos` SET `title` = :title:, `status` = :status:
+WHERE `id` IS NULL', [...], false)
+ 4 APPPATH\Models\Todos.php(26): CodeIgniter\Database\BaseBuilder->update([...])
+ 5 APPPATH\Controllers\Todo.php(52): App\Models\Todos->update(null, [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->update()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 07:24:32 --> [Caused by] mysqli_sql_exception: Unknown column 'title' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `todos` SET `title` = NULL, `status` = NULL
+WHERE `id` IS NULL', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `todos` SET `title` = NULL, `status` = NULL
+WHERE `id` IS NULL')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `todos` SET `title` = NULL, `status` = NULL
+WHERE `id` IS NULL')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2516): CodeIgniter\Database\BaseConnection->query('UPDATE `todos` SET `title` = :title:, `status` = :status:
+WHERE `id` IS NULL', [...], false)
+ 5 APPPATH\Models\Todos.php(26): CodeIgniter\Database\BaseBuilder->update([...])
+ 6 APPPATH\Controllers\Todo.php(52): App\Models\Todos->update(null, [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->update()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-11-14 07:27:53 --> mysqli_sql_exception: Unknown column 'title' in 'field list' in D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `todos` ...', 0)
+#1 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `todos` ...')
+#2 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `todos` ...')
+#3 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Database\BaseBuilder.php(2516): CodeIgniter\Database\BaseConnection->query('UPDATE `todos` ...', Array, false)
+#4 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\app\Models\Todos.php(26): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\app\Controllers\Todo.php(52): App\Models\Todos->update(NULL, Array)
+#6 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\CodeIgniter.php(933): App\Controllers\Todo->update()
+#7 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+#8 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2024-11-14 07:27:53 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'title' in 'field list'
+[Method: POST, Route: edit]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2516): CodeIgniter\Database\BaseConnection->query('UPDATE `todos` SET `title` = :title:, `status` = :status:
+WHERE `id` IS NULL', [...], false)
+ 2 APPPATH\Models\Todos.php(26): CodeIgniter\Database\BaseBuilder->update([...])
+ 3 APPPATH\Controllers\Todo.php(52): App\Models\Todos->update(null, [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->update()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 07:27:53 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'title' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `todos` SET `title` = NULL, `status` = NULL
+WHERE `id` IS NULL')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `todos` SET `title` = NULL, `status` = NULL
+WHERE `id` IS NULL')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2516): CodeIgniter\Database\BaseConnection->query('UPDATE `todos` SET `title` = :title:, `status` = :status:
+WHERE `id` IS NULL', [...], false)
+ 4 APPPATH\Models\Todos.php(26): CodeIgniter\Database\BaseBuilder->update([...])
+ 5 APPPATH\Controllers\Todo.php(52): App\Models\Todos->update(null, [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->update()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 07:27:53 --> [Caused by] mysqli_sql_exception: Unknown column 'title' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `todos` SET `title` = NULL, `status` = NULL
+WHERE `id` IS NULL', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `todos` SET `title` = NULL, `status` = NULL
+WHERE `id` IS NULL')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `todos` SET `title` = NULL, `status` = NULL
+WHERE `id` IS NULL')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2516): CodeIgniter\Database\BaseConnection->query('UPDATE `todos` SET `title` = :title:, `status` = :status:
+WHERE `id` IS NULL', [...], false)
+ 5 APPPATH\Models\Todos.php(26): CodeIgniter\Database\BaseBuilder->update([...])
+ 6 APPPATH\Controllers\Todo.php(52): App\Models\Todos->update(null, [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->update()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-11-14 07:28:03 --> mysqli_sql_exception: Unknown column 'title' in 'field list' in D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `todos` ...', 0)
+#1 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `todos` ...')
+#2 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `todos` ...')
+#3 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Database\BaseBuilder.php(2516): CodeIgniter\Database\BaseConnection->query('UPDATE `todos` ...', Array, false)
+#4 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\app\Models\Todos.php(26): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\app\Controllers\Todo.php(52): App\Models\Todos->update(NULL, Array)
+#6 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\CodeIgniter.php(933): App\Controllers\Todo->update()
+#7 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+#8 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2024-11-14 07:28:03 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'title' in 'field list'
+[Method: POST, Route: edit]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2516): CodeIgniter\Database\BaseConnection->query('UPDATE `todos` SET `title` = :title:, `status` = :status:
+WHERE `id` IS NULL', [...], false)
+ 2 APPPATH\Models\Todos.php(26): CodeIgniter\Database\BaseBuilder->update([...])
+ 3 APPPATH\Controllers\Todo.php(52): App\Models\Todos->update(null, [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->update()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 07:28:03 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'title' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `todos` SET `title` = NULL, `status` = NULL
+WHERE `id` IS NULL')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `todos` SET `title` = NULL, `status` = NULL
+WHERE `id` IS NULL')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2516): CodeIgniter\Database\BaseConnection->query('UPDATE `todos` SET `title` = :title:, `status` = :status:
+WHERE `id` IS NULL', [...], false)
+ 4 APPPATH\Models\Todos.php(26): CodeIgniter\Database\BaseBuilder->update([...])
+ 5 APPPATH\Controllers\Todo.php(52): App\Models\Todos->update(null, [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->update()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 07:28:03 --> [Caused by] mysqli_sql_exception: Unknown column 'title' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `todos` SET `title` = NULL, `status` = NULL
+WHERE `id` IS NULL', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `todos` SET `title` = NULL, `status` = NULL
+WHERE `id` IS NULL')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `todos` SET `title` = NULL, `status` = NULL
+WHERE `id` IS NULL')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2516): CodeIgniter\Database\BaseConnection->query('UPDATE `todos` SET `title` = :title:, `status` = :status:
+WHERE `id` IS NULL', [...], false)
+ 5 APPPATH\Models\Todos.php(26): CodeIgniter\Database\BaseBuilder->update([...])
+ 6 APPPATH\Controllers\Todo.php(52): App\Models\Todos->update(null, [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->update()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 07:28:59 --> ErrorException: Undefined variable $todos
+[Method: POST, Route: todo1]
+in APPPATH\Views\todo1.php on line 1.
+ 1 APPPATH\Views\todo1.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $todos', 'D:\\Documents\\xamppserver\\htdocs\\advancephp\\PHP_FRAMEWORK\\code9\\app\\Views\\todo1.php', 1)
+ 2 SYSTEMPATH\View\View.php(234): include('D:\\Documents\\xamppserver\\htdocs\\advancephp\\PHP_FRAMEWORK\\code9\\app\\Views\\todo1.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('todo1', [], true)
+ 5 APPPATH\Controllers\Todo.php(65): view('todo1')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->todo1()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 07:30:59 --> ErrorException: Undefined variable $todos
+[Method: POST, Route: todo1]
+in APPPATH\Views\todo1.php on line 1.
+ 1 APPPATH\Views\todo1.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $todos', 'D:\\Documents\\xamppserver\\htdocs\\advancephp\\PHP_FRAMEWORK\\code9\\app\\Views\\todo1.php', 1)
+ 2 SYSTEMPATH\View\View.php(234): include('D:\\Documents\\xamppserver\\htdocs\\advancephp\\PHP_FRAMEWORK\\code9\\app\\Views\\todo1.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('todo1', [], true)
+ 5 APPPATH\Controllers\Todo.php(65): view('todo1')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->todo1()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 07:31:35 --> ErrorException: Undefined variable $todos
+[Method: GET, Route: todo/todo1]
+in APPPATH\Views\todo1.php on line 1.
+ 1 APPPATH\Views\todo1.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $todos', 'D:\\Documents\\xamppserver\\htdocs\\advancephp\\PHP_FRAMEWORK\\code9\\app\\Views\\todo1.php', 1)
+ 2 SYSTEMPATH\View\View.php(234): include('D:\\Documents\\xamppserver\\htdocs\\advancephp\\PHP_FRAMEWORK\\code9\\app\\Views\\todo1.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('todo1', [], true)
+ 5 APPPATH\Controllers\Todo.php(65): view('todo1')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->todo1()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-11-14 07:33:52 --> mysqli_sql_exception: Unknown column 'title' in 'field list' in D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `todos` ...', 0)
+#1 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `todos` ...')
+#2 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `todos` ...')
+#3 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Database\BaseBuilder.php(2516): CodeIgniter\Database\BaseConnection->query('UPDATE `todos` ...', Array, false)
+#4 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\app\Models\Todos.php(26): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\app\Controllers\Todo.php(52): App\Models\Todos->update(NULL, Array)
+#6 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\CodeIgniter.php(933): App\Controllers\Todo->update()
+#7 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+#8 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2024-11-14 07:33:52 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'title' in 'field list'
+[Method: GET, Route: edit]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2516): CodeIgniter\Database\BaseConnection->query('UPDATE `todos` SET `title` = :title:, `status` = :status:
+WHERE `id` IS NULL', [...], false)
+ 2 APPPATH\Models\Todos.php(26): CodeIgniter\Database\BaseBuilder->update([...])
+ 3 APPPATH\Controllers\Todo.php(52): App\Models\Todos->update(null, [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->update()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 07:33:52 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'title' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `todos` SET `title` = NULL, `status` = NULL
+WHERE `id` IS NULL')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `todos` SET `title` = NULL, `status` = NULL
+WHERE `id` IS NULL')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2516): CodeIgniter\Database\BaseConnection->query('UPDATE `todos` SET `title` = :title:, `status` = :status:
+WHERE `id` IS NULL', [...], false)
+ 4 APPPATH\Models\Todos.php(26): CodeIgniter\Database\BaseBuilder->update([...])
+ 5 APPPATH\Controllers\Todo.php(52): App\Models\Todos->update(null, [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->update()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 07:33:52 --> [Caused by] mysqli_sql_exception: Unknown column 'title' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `todos` SET `title` = NULL, `status` = NULL
+WHERE `id` IS NULL', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `todos` SET `title` = NULL, `status` = NULL
+WHERE `id` IS NULL')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `todos` SET `title` = NULL, `status` = NULL
+WHERE `id` IS NULL')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2516): CodeIgniter\Database\BaseConnection->query('UPDATE `todos` SET `title` = :title:, `status` = :status:
+WHERE `id` IS NULL', [...], false)
+ 5 APPPATH\Models\Todos.php(26): CodeIgniter\Database\BaseBuilder->update([...])
+ 6 APPPATH\Controllers\Todo.php(52): App\Models\Todos->update(null, [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->update()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 08:11:02 --> Error: Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+[Method: POST, Route: edit]
+in APPPATH\Controllers\Todo.php on line 56.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->update()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 08:12:32 --> Error: Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+[Method: POST, Route: edit]
+in APPPATH\Controllers\Todo.php on line 56.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->update()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 08:12:40 --> Error: Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+[Method: POST, Route: edit]
+in APPPATH\Controllers\Todo.php on line 56.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->update()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 08:13:47 --> Error: Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+[Method: POST, Route: edit]
+in APPPATH\Controllers\Todo.php on line 56.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->update()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 08:14:46 --> Error: Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+[Method: POST, Route: edit]
+in APPPATH\Controllers\Todo.php on line 56.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->update()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 08:15:21 --> Error: Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+[Method: POST, Route: edit]
+in APPPATH\Controllers\Todo.php on line 56.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->update()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 08:15:26 --> Error: Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+[Method: POST, Route: edit]
+in APPPATH\Controllers\Todo.php on line 56.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->update()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 08:15:37 --> Error: Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+[Method: POST, Route: edit]
+in APPPATH\Controllers\Todo.php on line 56.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->update()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 08:15:43 --> Error: Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+[Method: POST, Route: edit]
+in APPPATH\Controllers\Todo.php on line 56.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->update()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 08:15:49 --> Error: Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+[Method: POST, Route: edit]
+in APPPATH\Controllers\Todo.php on line 56.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->update()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 08:16:16 --> Error: Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+[Method: POST, Route: edit]
+in APPPATH\Controllers\Todo.php on line 56.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->update()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 08:16:54 --> Error: Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+[Method: POST, Route: edit]
+in APPPATH\Controllers\Todo.php on line 56.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->update()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 08:19:35 --> Error: Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+[Method: POST, Route: edit]
+in APPPATH\Controllers\Todo.php on line 56.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->update()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-14 08:19:54 --> Error: Object of class CodeIgniter\HTTP\RedirectResponse could not be converted to string
+[Method: POST, Route: edit]
+in APPPATH\Controllers\Todo.php on line 56.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->update()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

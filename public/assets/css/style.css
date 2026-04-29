@@ -1,0 +1,60 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+
+}
+
+.navbar{
+    display: flex;
+    width: 100%;
+    height: 70px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar > ul{
+    display: flex;
+    justify-content: flex-end;
+    width: 80%;
+    padding-left: 100px;
+}
+.navbar h1 , #login{
+width: 10%;
+}
+
+.navbar ul li{
+    list-style: none;
+    margin-left: 10px;
+    display: inline-block;
+}
+
+
+.navbar ul li a {
+text-decoration: none;
+color:green;
+}
+
+
+.navbar ul li a:hover {
+    color:tomato;
+}
+
+
+.navbar ul li ul {
+    position: absolute;
+    display: none;
+}
+
+
+.navbar ul li:hover > ul {
+    display: flex;
+    flex-direction: column;
+    top:15px;
+}
+
+#login > button{
+    width: 100%;
+    background-color: #124ef1;
+    border-radius: 25px;
+}

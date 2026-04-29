@@ -1,0 +1,260 @@
+CRITICAL - 2024-10-26 04:14:59 --> Error: Call to undefined method App\Models\Todos::insert()
+[Method: POST, Route: todo/store]
+in APPPATH\Controllers\Todo.php on line 29.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->store()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-26 04:15:43 --> Error: Call to undefined method App\Models\Todos::insert()
+[Method: POST, Route: todo/store]
+in APPPATH\Controllers\Todo.php on line 29.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->store()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-10-26 04:16:20 --> mysqli_sql_exception: Unknown column 'title' in 'field list' in D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `to...', 0)
+#1 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `to...')
+#2 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `to...')
+#3 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `to...', Array, false)
+#4 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\app\Models\Todos.php(18): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\app\Controllers\Todo.php(29): App\Models\Todos->create(Array)
+#6 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\CodeIgniter.php(933): App\Controllers\Todo->store()
+#7 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+#8 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2024-10-26 04:16:20 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'title' in 'field list'
+[Method: POST, Route: todo/store]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `todos` (`title`) VALUES (:title:)', [...], false)
+ 2 APPPATH\Models\Todos.php(18): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Todo.php(29): App\Models\Todos->create([...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->store()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-26 04:16:20 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'title' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `todos` (`title`) VALUES (NULL)')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `todos` (`title`) VALUES (NULL)')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `todos` (`title`) VALUES (:title:)', [...], false)
+ 4 APPPATH\Models\Todos.php(18): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Todo.php(29): App\Models\Todos->create([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->store()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-26 04:16:20 --> [Caused by] mysqli_sql_exception: Unknown column 'title' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `todos` (`title`) VALUES (NULL)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `todos` (`title`) VALUES (NULL)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `todos` (`title`) VALUES (NULL)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `todos` (`title`) VALUES (:title:)', [...], false)
+ 5 APPPATH\Models\Todos.php(18): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Todo.php(29): App\Models\Todos->create([...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->store()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-10-26 04:17:39 --> mysqli_sql_exception: Duplicate entry '0' for key 'PRIMARY' in D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `to...', 0)
+#1 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `to...')
+#2 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `to...')
+#3 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `to...', Array, false)
+#4 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\app\Models\Todos.php(18): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\app\Controllers\Todo.php(29): App\Models\Todos->create(Array)
+#6 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\CodeIgniter.php(933): App\Controllers\Todo->store()
+#7 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+#8 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2024-10-26 04:17:39 --> CodeIgniter\Database\Exceptions\DatabaseException: Duplicate entry '0' for key 'PRIMARY'
+[Method: POST, Route: todo/store]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `todos` (`content`) VALUES (:content:)', [...], false)
+ 2 APPPATH\Models\Todos.php(18): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Todo.php(29): App\Models\Todos->create([...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->store()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-26 04:17:39 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Duplicate entry '0' for key 'PRIMARY'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `todos` (`content`) VALUES (\'\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `todos` (`content`) VALUES (\'\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `todos` (`content`) VALUES (:content:)', [...], false)
+ 4 APPPATH\Models\Todos.php(18): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Todo.php(29): App\Models\Todos->create([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->store()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-26 04:17:39 --> [Caused by] mysqli_sql_exception: Duplicate entry '0' for key 'PRIMARY'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `todos` (`content`) VALUES (\'\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `todos` (`content`) VALUES (\'\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `todos` (`content`) VALUES (\'\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2340): CodeIgniter\Database\BaseConnection->query('INSERT INTO `todos` (`content`) VALUES (:content:)', [...], false)
+ 5 APPPATH\Models\Todos.php(18): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Todo.php(29): App\Models\Todos->create([...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->store()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-26 04:51:56 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: todo]
+in APPPATH\Views\todo.php on line 68.
+ 1 APPPATH\Views\todo.php(68): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'D:\\Documents\\xamppserver\\htdocs\\advancephp\\PHP_FRAMEWORK\\code9\\app\\Views\\todo.php', 68)
+ 2 SYSTEMPATH\View\View.php(234): include('D:\\Documents\\xamppserver\\htdocs\\advancephp\\PHP_FRAMEWORK\\code9\\app\\Views\\todo.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('todo', [], true)
+ 5 APPPATH\Controllers\Todo.php(16): view('todo', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-26 04:52:47 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: todo]
+in APPPATH\Views\todo.php on line 68.
+ 1 APPPATH\Views\todo.php(68): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'D:\\Documents\\xamppserver\\htdocs\\advancephp\\PHP_FRAMEWORK\\code9\\app\\Views\\todo.php', 68)
+ 2 SYSTEMPATH\View\View.php(234): include('D:\\Documents\\xamppserver\\htdocs\\advancephp\\PHP_FRAMEWORK\\code9\\app\\Views\\todo.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('todo', [], true)
+ 5 APPPATH\Controllers\Todo.php(16): view('todo', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-26 04:53:00 --> Error: Object of class stdClass could not be converted to string
+[Method: GET, Route: todo]
+in APPPATH\Views\todo.php on line 68.
+ 1 SYSTEMPATH\View\View.php(234): include()
+ 2 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('todo', [], true)
+ 4 APPPATH\Controllers\Todo.php(16): view('todo', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->index()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-26 04:53:15 --> ErrorException: Attempt to read property "id" on array
+[Method: GET, Route: todo]
+in APPPATH\Views\todo.php on line 68.
+ 1 APPPATH\Views\todo.php(68): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "id" on array', 'D:\\Documents\\xamppserver\\htdocs\\advancephp\\PHP_FRAMEWORK\\code9\\app\\Views\\todo.php', 68)
+ 2 SYSTEMPATH\View\View.php(234): include('D:\\Documents\\xamppserver\\htdocs\\advancephp\\PHP_FRAMEWORK\\code9\\app\\Views\\todo.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('todo', [], true)
+ 5 APPPATH\Controllers\Todo.php(16): view('todo', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-26 04:53:27 --> ErrorException: Array to string conversion
+[Method: GET, Route: todo]
+in APPPATH\Views\todo.php on line 68.
+ 1 APPPATH\Views\todo.php(68): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string conversion', 'D:\\Documents\\xamppserver\\htdocs\\advancephp\\PHP_FRAMEWORK\\code9\\app\\Views\\todo.php', 68)
+ 2 SYSTEMPATH\View\View.php(234): include('D:\\Documents\\xamppserver\\htdocs\\advancephp\\PHP_FRAMEWORK\\code9\\app\\Views\\todo.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('todo', [], true)
+ 5 APPPATH\Controllers\Todo.php(16): view('todo', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-26 04:54:27 --> ErrorException: Undefined property: stdClass::$data
+[Method: GET, Route: todo]
+in APPPATH\Views\todo.php on line 68.
+ 1 APPPATH\Views\todo.php(68): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$data', 'D:\\Documents\\xamppserver\\htdocs\\advancephp\\PHP_FRAMEWORK\\code9\\app\\Views\\todo.php', 68)
+ 2 SYSTEMPATH\View\View.php(234): include('D:\\Documents\\xamppserver\\htdocs\\advancephp\\PHP_FRAMEWORK\\code9\\app\\Views\\todo.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('todo', [], true)
+ 5 APPPATH\Controllers\Todo.php(16): view('todo', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-26 04:54:39 --> ErrorException: Undefined variable $data
+[Method: GET, Route: todo]
+in APPPATH\Views\todo.php on line 68.
+ 1 APPPATH\Views\todo.php(68): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $data', 'D:\\Documents\\xamppserver\\htdocs\\advancephp\\PHP_FRAMEWORK\\code9\\app\\Views\\todo.php', 68)
+ 2 SYSTEMPATH\View\View.php(234): include('D:\\Documents\\xamppserver\\htdocs\\advancephp\\PHP_FRAMEWORK\\code9\\app\\Views\\todo.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('todo', [], true)
+ 5 APPPATH\Controllers\Todo.php(16): view('todo', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-26 05:09:53 --> ArgumentCountError: Too few arguments to function App\Controllers\Todo::delete(), 0 passed in D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\CodeIgniter.php on line 933 and exactly 1 expected
+[Method: GET, Route: todo/delete]
+in APPPATH\Controllers\Todo.php on line 50.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->delete()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-26 05:10:16 --> ArgumentCountError: Too few arguments to function App\Controllers\Todo::delete(), 0 passed in D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\CodeIgniter.php on line 933 and exactly 1 expected
+[Method: GET, Route: todo/delete]
+in APPPATH\Controllers\Todo.php on line 50.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->delete()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-26 05:10:30 --> ArgumentCountError: Too few arguments to function App\Controllers\Todo::delete(), 0 passed in D:\Documents\xamppserver\htdocs\advancephp\PHP_FRAMEWORK\code9\system\CodeIgniter.php on line 933 and exactly 1 expected
+[Method: GET, Route: todo/delete]
+in APPPATH\Controllers\Todo.php on line 50.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->delete()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-26 05:10:40 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "delete="
+[Method: GET, Route: todo/delete=]
+in SYSTEMPATH\Router\Router.php on line 737.
+ 1 SYSTEMPATH\Router\Router.php(204): CodeIgniter\Router\Router->checkDisallowedChars('todo/delete=')
+ 2 SYSTEMPATH\CodeIgniter.php(834): CodeIgniter\Router\Router->handle('todo/delete=')
+ 3 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

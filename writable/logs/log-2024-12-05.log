@@ -1,0 +1,15 @@
+CRITICAL - 2024-12-05 05:15:12 --> ErrorException: include(components/todoFooter): Failed to open stream: No such file or directory
+[Method: GET, Route: todo]
+in APPPATH\Views\todo.php on line 22.
+ 1 APPPATH\Views\todo.php(22): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(components/todoFooter): Failed to open stream: No such file or directory', 'D:\\Documents\\xamppserver\\htdocs\\advancephp\\PHP_FRAMEWORK\\code9\\app\\Views\\todo.php', 22)
+ 2 APPPATH\Views\todo.php(22): include()
+ 3 SYSTEMPATH\View\View.php(234): include('D:\\Documents\\xamppserver\\htdocs\\advancephp\\PHP_FRAMEWORK\\code9\\app\\Views\\todo.php')
+ 4 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('todo', [], true)
+ 6 APPPATH\Controllers\Todo.php(16): view('todo', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Todo->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Todo))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

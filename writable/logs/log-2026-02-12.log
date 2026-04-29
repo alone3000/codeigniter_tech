@@ -1,0 +1,23 @@
+CRITICAL - 2026-02-12 04:50:06 --> ErrorException: Undefined variable $data
+[Method: GET, Route: tutTodo]
+in APPPATH\Controllers\TutTodo.php on line 8.
+ 1 APPPATH\Controllers\TutTodo.php(8): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $data', 'D:\\Documents\\xamppserver\\htdocs\\advancephp\\PHP_FRAMEWORK\\code9\\app\\Controllers\\TutTodo.php', 8)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TutTodo->index()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TutTodo))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-02-12 05:06:25 --> Error: Cannot use object of type stdClass as array
+[Method: GET, Route: tutTodo]
+in APPPATH\Views\tutTodo.php on line 19.
+ 1 SYSTEMPATH\View\View.php(234): include()
+ 2 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('tutTodo', [], true)
+ 4 APPPATH\Controllers\TutTodo.php(16): view('tutTodo', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\TutTodo->index()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TutTodo))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
